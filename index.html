@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yes Papa — Adult Digital Marketing Agency</title>
+  <meta name="description" content="Yes Papa is a premium digital marketing agency exclusively serving adult service providers, escort directories, and companion brands. SEO, paid ads, web design & more." />
+  <meta name="keywords" content="adult digital marketing agency, escort SEO, adult website marketing, escort advertising, adult industry marketing" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --noir: #0D0B0F;
+      --deep: #150E1C;
+      --plum: #2A1040;
+      --gold: #C9A96E;
+      --gold-light: #E8C98A;
+      --rose: #D4607A;
+      --mist: #F0EAF5;
+      --white: #FAF8FC;
+      --text-dim: rgba(240,234,245,0.55);
+      --text-mid: rgba(240,234,245,0.80);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--noir);
+      color: var(--mist);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 22px 60px;
+      background: linear-gradient(to bottom, rgba(13,11,15,0.95), transparent);
+      backdrop-filter: blur(4px);
+    }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      text-decoration: none;
+    }
+    .nav-logo span { color: var(--rose); font-style: italic; }
+    .nav-links { display: flex; gap: 36px; list-style: none; }
+    .nav-links a {
+      color: var(--text-mid); text-decoration: none;
+      font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase;
+      transition: color 0.25s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 9px 24px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+    }
+    .nav-cta:hover { background: var(--gold); color: var(--noir); }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 120px 40px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0; z-index: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 50% 40%, rgba(42,16,64,0.7) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(212,96,122,0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 80% 20%, rgba(201,169,110,0.08) 0%, transparent 60%),
+        var(--noir);
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A96E' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--rose);
+      border: 1px solid rgba(212,96,122,0.3);
+      padding: 6px 18px;
+      margin-bottom: 32px;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3.2rem, 8vw, 7.5rem);
+      font-weight: 300;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold);
+      font-weight: 300;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: var(--text-mid);
+      max-width: 560px;
+      margin: 24px auto 48px;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+    .hero-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--rose), #B8445E);
+      color: white;
+      padding: 15px 38px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border: none; cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(212,96,122,0.35); }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid rgba(201,169,110,0.4);
+      color: var(--gold);
+      padding: 15px 38px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.3s;
+    }
+    .btn-outline:hover { border-color: var(--gold); background: rgba(201,169,110,0.08); }
+    .hero-divider {
+      width: 1px; height: 70px;
+      background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+      margin: 64px auto 0;
+      opacity: 0.4;
+    }
+
+    /* STATS */
+    .stats {
+      background: var(--deep);
+      border-top: 1px solid rgba(201,169,110,0.12);
+      border-bottom: 1px solid rgba(201,169,110,0.12);
+      padding: 52px 60px;
+      display: flex; justify-content: center; gap: 80px; flex-wrap: wrap;
+    }
+    .stat-item { text-align: center; }
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3rem; font-weight: 600;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .stat-label { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-dim); margin-top: 6px; }
+
+    /* SECTION BASE */
+    section { padding: 100px 60px; max-width: 1200px; margin: 0 auto; }
+    .section-full { max-width: 100%; padding: 100px 0; }
+    .section-eyebrow {
+      font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--rose); margin-bottom: 16px;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 300; line-height: 1.2;
+      color: var(--white); margin-bottom: 20px;
+    }
+    .section-title em { font-style: italic; color: var(--gold); }
+    .section-body { color: var(--text-mid); max-width: 520px; line-height: 1.9; }
+
+    /* WHY */
+    .why-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 0; margin-top: 80px;
+    }
+    .why-item {
+      padding: 48px;
+      border: 1px solid rgba(201,169,110,0.1);
+      margin: -1px 0 0 -1px;
+      transition: background 0.3s;
+    }
+    .why-item:hover { background: rgba(42,16,64,0.4); }
+    .why-icon {
+      width: 48px; height: 48px;
+      border: 1px solid rgba(212,96,122,0.3);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 24px;
+      font-size: 1.3rem;
+    }
+    .why-item h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem; font-weight: 400;
+      color: var(--white); margin-bottom: 12px;
+    }
+    .why-item p { color: var(--text-dim); font-size: 0.9rem; line-height: 1.8; }
+
+    /* SERVICES */
+    .services-wrap {
+      background: linear-gradient(180deg, var(--noir) 0%, var(--deep) 50%, var(--noir) 100%);
+      padding: 100px 0;
+    }
+    .services-inner { max-width: 1200px; margin: 0 auto; padding: 0 60px; }
+    .services-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 60px; flex-wrap: wrap; gap: 24px; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .service-card {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(201,169,110,0.12);
+      padding: 40px 32px;
+      position: relative; overflow: hidden;
+      transition: all 0.3s;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--rose), var(--gold));
+      transform: scaleX(0); transform-origin: left;
+      transition: transform 0.4s;
+    }
+    .service-card:hover { border-color: rgba(201,169,110,0.3); background: rgba(42,16,64,0.3); }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.85rem; color: rgba(201,169,110,0.35);
+      letter-spacing: 0.1em; margin-bottom: 24px;
+      font-style: italic;
+    }
+    .service-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem; font-weight: 400;
+      color: var(--white); margin-bottom: 14px;
+    }
+    .service-card p { color: var(--text-dim); font-size: 0.87rem; line-height: 1.85; }
+    .service-tags { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .service-tag {
+      font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--gold); border: 1px solid rgba(201,169,110,0.25);
+      padding: 4px 12px;
+    }
+
+    /* HOW IT WORKS */
+    .how-wrap { max-width: 1200px; margin: 0 auto; padding: 0 60px; }
+    .how-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 64px; }
+    .how-step {
+      padding: 40px 32px 40px 0;
+      border-right: 1px solid rgba(201,169,110,0.1);
+      position: relative;
+    }
+    .how-step:last-child { border-right: none; }
+    .how-step-n {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4rem; font-weight: 300;
+      color: rgba(201,169,110,0.12); line-height: 1;
+      margin-bottom: 20px;
+    }
+    .how-step h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem; color: var(--white);
+      margin-bottom: 12px;
+    }
+    .how-step p { color: var(--text-dim); font-size: 0.85rem; line-height: 1.8; padding-right: 16px; }
+
+    /* NICHE */
+    .niche-wrap {
+      background: var(--plum);
+      padding: 80px 0;
+    }
+    .niche-inner { max-width: 1200px; margin: 0 auto; padding: 0 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .niche-list { list-style: none; margin-top: 32px; }
+    .niche-list li {
+      display: flex; align-items: flex-start; gap: 16px;
+      padding: 18px 0; border-bottom: 1px solid rgba(201,169,110,0.1);
+      color: var(--text-mid); font-size: 0.9rem;
+    }
+    .niche-list li:last-child { border-bottom: none; }
+    .niche-check { color: var(--gold); font-size: 0.8rem; margin-top: 3px; flex-shrink: 0; }
+    .niche-quote {
+      background: rgba(0,0,0,0.25);
+      border-left: 2px solid var(--rose);
+      padding: 40px 40px;
+    }
+    .niche-quote blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem; font-style: italic; font-weight: 300;
+      color: var(--mist); line-height: 1.6;
+    }
+    .niche-quote cite { display: block; margin-top: 20px; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); font-style: normal; }
+
+    /* TESTIMONIALS */
+    .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 60px; }
+    .testi-card {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(201,169,110,0.1);
+      padding: 36px;
+    }
+    .testi-stars { color: var(--gold); letter-spacing: 3px; font-size: 0.8rem; margin-bottom: 20px; }
+    .testi-card p { color: var(--text-mid); font-style: italic; font-size: 0.9rem; line-height: 1.8; margin-bottom: 24px; }
+    .testi-author { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); }
+    .testi-author span { color: var(--gold); }
+
+    /* CTA SECTION */
+    .cta-wrap {
+      background:
+        radial-gradient(ellipse 80% 80% at 50% 50%, rgba(42,16,64,0.9) 0%, var(--noir) 70%);
+      border-top: 1px solid rgba(201,169,110,0.12);
+      padding: 120px 60px;
+      text-align: center;
+    }
+    .cta-inner { max-width: 700px; margin: 0 auto; }
+    .cta-wrap h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      font-weight: 300; line-height: 1.15;
+      color: var(--white); margin-bottom: 20px;
+    }
+    .cta-wrap h2 em { font-style: italic; color: var(--gold); }
+    .cta-wrap p { color: var(--text-mid); margin-bottom: 48px; font-size: 1rem; }
+    .cta-form { display: flex; gap: 0; max-width: 500px; margin: 0 auto; }
+    .cta-form input {
+      flex: 1; background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,169,110,0.25); border-right: none;
+      color: var(--white); padding: 15px 20px;
+      font-family: 'DM Sans', sans-serif; font-size: 0.9rem;
+      outline: none;
+    }
+    .cta-form input::placeholder { color: var(--text-dim); }
+    .cta-form input:focus { border-color: rgba(201,169,110,0.5); }
+    .cta-form button {
+      background: var(--rose); border: 1px solid var(--rose);
+      color: white; padding: 15px 28px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
+      cursor: pointer; white-space: nowrap;
+      transition: background 0.25s;
+    }
+    .cta-form button:hover { background: #c0566f; }
+    .cta-note { margin-top: 16px; font-size: 0.75rem; color: var(--text-dim); }
+
+    /* FOOTER */
+    footer {
+      background: var(--deep);
+      border-top: 1px solid rgba(201,169,110,0.1);
+      padding: 60px;
+    }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; }
+    .footer-brand .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem; font-weight: 600;
+      color: var(--gold); margin-bottom: 16px;
+    }
+    .footer-brand .logo span { color: var(--rose); font-style: italic; }
+    .footer-brand p { color: var(--text-dim); font-size: 0.85rem; line-height: 1.8; }
+    .footer-col h4 {
+      font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--text-dim); margin-bottom: 20px;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 10px; }
+    .footer-col a { color: var(--text-mid); text-decoration: none; font-size: 0.87rem; transition: color 0.2s; }
+    .footer-col a:hover { color: var(--gold); }
+    .footer-bottom {
+      max-width: 1200px; margin: 48px auto 0;
+      border-top: 1px solid rgba(201,169,110,0.08);
+      padding-top: 28px;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.75rem; color: var(--text-dim); flex-wrap: wrap; gap: 12px;
+    }
+
+    /* DISC */
+    .disclaimer {
+      background: rgba(0,0,0,0.3);
+      padding: 14px 60px;
+      text-align: center;
+      font-size: 0.72rem; color: rgba(240,234,245,0.3);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      nav { padding: 18px 24px; }
+      .nav-links { display: none; }
+      section { padding: 70px 24px; }
+      .stats { padding: 40px 24px; gap: 40px; }
+      .why-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .how-steps { grid-template-columns: 1fr 1fr; }
+      .niche-inner { grid-template-columns: 1fr; gap: 40px; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+      .services-inner { padding: 0 24px; }
+      .how-wrap { padding: 0 24px; }
+      .niche-inner { padding: 0 24px; }
+      .cta-wrap { padding: 80px 24px; }
+      footer { padding: 60px 24px; }
+      .disclaimer { padding: 14px 24px; }
+      .cta-form { flex-direction: column; }
+      .cta-form input { border-right: 1px solid rgba(201,169,110,0.25); border-bottom: none; }
+    }
+
+    @media (max-width: 600px) {
+      .how-steps { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 2.8rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#">Yes<span>Papa</span></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">Why Us</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#testimonials">Results</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get Started</a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-eyebrow">Adult Digital Marketing Agency</div>
+    <h1>We Market What<br /><em>Others Won't Touch</em></h1>
+    <p class="hero-sub">
+      Yes Papa is a full-service digital marketing agency built exclusively for adult service providers, escort directories, and companion brands — no judgment, just results.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Book a Free Strategy Call</a>
+      <a href="#services" class="btn-outline">Our Services</a>
+    </div>
+    <div class="hero-divider"></div>
+  </header>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat-item">
+      <div class="stat-num">350+</div>
+      <div class="stat-label">Adult Clients Served</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">7+</div>
+      <div class="stat-label">Years in Adult Marketing</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">4.8×</div>
+      <div class="stat-label">Average ROI Delivered</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Discreet & Confidential</div>
+    </div>
+  </div>
+
+  <!-- WHY -->
+  <section id="about">
+    <div class="section-eyebrow">Why Yes Papa</div>
+    <h2 class="section-title">The Only Agency That<br /><em>Truly Understands</em> Your Industry</h2>
+    <p class="section-body">Most agencies turn you away. Generic marketers waste your budget on strategies that get suspended. We were built for this industry — from the ground up.</p>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="why-icon">🔒</div>
+        <h3>Complete Discretion</h3>
+        <p>Your brand, client data, and campaigns are handled with strict confidentiality. We operate under NDAs and never list adult clients publicly without consent.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">⚡</div>
+        <h3>Adult-Safe Ad Networks</h3>
+        <p>We run paid traffic through adult-compliant channels — no more account bans, payment processor issues, or wasted ad spend on mainstream platforms that reject you.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">🎯</div>
+        <h3>Industry-Specific SEO</h3>
+        <p>We know exactly which adult keywords convert, which directories dominate SERPs, and how to rank escort and companion service pages without triggering penalties.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">📈</div>
+        <h3>Proven Adult Funnels</h3>
+        <p>Our conversion funnels are battle-tested across escort agencies, independent providers, and adult directories — we've seen what works and what burns budgets.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <div class="services-wrap" id="services">
+    <div class="services-inner">
+      <div class="services-header">
+        <div>
+          <div class="section-eyebrow">What We Do</div>
+          <h2 class="section-title">Services Built for the<br /><em>Adult Industry</em></h2>
+        </div>
+        <a href="#contact" class="btn-outline">Discuss Your Needs</a>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <h3>SEO for Escort &amp; Adult Sites</h3>
+          <p>Rank on Google for high-intent adult keywords. We handle on-page, technical SEO, and link building through adult-friendly directories and citation networks.</p>
+          <div class="service-tags">
+            <span class="service-tag">Keyword Research</span>
+            <span class="service-tag">Link Building</span>
+            <span class="service-tag">Local SEO</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">02</div>
+          <h3>Adult Paid Advertising</h3>
+          <p>Traffic from adult-compliant ad networks like TrafficJunky, ExoClick, and others. Retargeting, display, and native ads designed to convert discreetly.</p>
+          <div class="service-tags">
+            <span class="service-tag">Display Ads</span>
+            <span class="service-tag">Native Ads</span>
+            <span class="service-tag">Retargeting</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <h3>Website Design &amp; Development</h3>
+          <p>Custom, mobile-first websites for escort agencies, directories, and independent companions. Fast, discreet, built to rank and convert from day one.</p>
+          <div class="service-tags">
+            <span class="service-tag">Custom Design</span>
+            <span class="service-tag">Age Verification</span>
+            <span class="service-tag">GDPR Ready</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">04</div>
+          <h3>Social Media Management</h3>
+          <p>Grow your brand on adult-friendly platforms — Twitter/X, Reddit, and OnlyFans — with content strategy, community management, and follower growth.</p>
+          <div class="service-tags">
+            <span class="service-tag">Content Strategy</span>
+            <span class="service-tag">Community Growth</span>
+            <span class="service-tag">Analytics</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">05</div>
+          <h3>Reputation Management</h3>
+          <p>Monitor and manage your online presence. Push down negative content, build trust signals, and ensure your brand's image stays professional and credible.</p>
+          <div class="service-tags">
+            <span class="service-tag">Review Management</span>
+            <span class="service-tag">Brand Monitoring</span>
+            <span class="service-tag">Crisis PR</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">06</div>
+          <h3>Email &amp; SMS Marketing</h3>
+          <p>Build loyal client lists and retain them with adult-compliant email campaigns, booking reminders, and promotional messaging that respects privacy laws.</p>
+          <div class="service-tags">
+            <span class="service-tag">List Building</span>
+            <span class="service-tag">Automation</span>
+            <span class="service-tag">Compliance</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROCESS -->
+  <div style="background: var(--noir); padding: 100px 0;" id="process">
+    <div class="how-wrap">
+      <div class="section-eyebrow">How It Works</div>
+      <h2 class="section-title">From First Call to<br /><em>Full Campaign</em></h2>
+      <div class="how-steps">
+        <div class="how-step">
+          <div class="how-step-n">1</div>
+          <h4>Confidential Consultation</h4>
+          <p>We start with a private strategy call to understand your business, goals, current challenges, and budget. No judgment, no forms asking for sensitive info.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-step-n">2</div>
+          <h4>Tailored Strategy</h4>
+          <p>Our team builds a custom marketing plan aligned with your niche — whether you're an independent escort, agency, or adult directory looking to scale.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-step-n">3</div>
+          <h4>Launch &amp; Optimise</h4>
+          <p>We execute the campaigns, monitor performance daily, and continuously optimise for lower cost-per-lead and higher qualified traffic.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-step-n">4</div>
+          <h4>Monthly Reporting</h4>
+          <p>Clear, jargon-free reports every month showing exactly what's working, what we're improving, and what your return on investment looks like.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NICHE SPECIALISMS -->
+  <div class="niche-wrap">
+    <div class="niche-inner">
+      <div>
+        <div class="section-eyebrow">Who We Work With</div>
+        <h2 class="section-title">Built for Every<br /><em>Corner of the</em><br />Adult Industry</h2>
+        <ul class="niche-list">
+          <li><span class="niche-check">◆</span> Independent Escort Providers</li>
+          <li><span class="niche-check">◆</span> Escort Agencies &amp; Directories</li>
+          <li><span class="niche-check">◆</span> Companionship &amp; Social Escort Services</li>
+          <li><span class="niche-check">◆</span> Adult Entertainment Websites</li>
+          <li><span class="niche-check">◆</span> OnlyFans Creators &amp; Managers</li>
+          <li><span class="niche-check">◆</span> Adult Cam &amp; Dating Platforms</li>
+        </ul>
+      </div>
+      <div class="niche-quote">
+        <blockquote>"We spent years being turned down by agencies who didn't understand our business. Yes Papa got us to page one in three months — and kept us there."</blockquote>
+        <cite>— London-based Escort Agency, Client since 2022</cite>
+      </div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-eyebrow">Client Results</div>
+    <h2 class="section-title">Real Outcomes,<br /><em>Real Businesses</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Yes Papa tripled our organic traffic in five months. They understand the adult space in a way no mainstream agency ever could. Completely discreet, incredibly professional."</p>
+        <div class="testi-author"><span>Scarlett</span> — Independent Escort, Dubai</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Our escort directory was stuck on page 3. After working with Yes Papa, we rank top 5 for every major city keyword. The ROI speaks for itself."</p>
+        <div class="testi-author"><span>Agency Director</span> — UK Escort Directory</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Finally, a team that handles paid ads without the bans. Our cost per inquiry dropped by 60% and our booking rate went through the roof."</p>
+        <div class="testi-author"><span>Elina</span> — Companion Services, Europe</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-wrap" id="contact">
+    <div class="cta-inner">
+      <div class="section-eyebrow">Start Today</div>
+      <h2>Ready to Grow Your<br /><em>Business With Confidence?</em></h2>
+      <p>Book your free, confidential strategy session. No spam, no judgment — just honest advice on how to grow your adult brand online.</p>
+      <div class="cta-form">
+        <input type="email" placeholder="Enter your email address" />
+        <button type="button">Book Free Call</button>
+      </div>
+      <p class="cta-note">🔒 100% confidential. We never share or publish client details.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">Yes<span>Papa</span></div>
+        <p>The adult industry's most trusted digital marketing partner. Discreet, results-driven, and built from the ground up to serve your niche.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">SEO</a></li>
+          <li><a href="#">Paid Ads</a></li>
+          <li><a href="#">Web Design</a></li>
+          <li><a href="#">Social Media</a></li>
+          <li><a href="#">Email Marketing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">GDPR</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2024 Yes Papa Digital. All rights reserved.</div>
+      <div>Adult content marketing. 18+ only. We comply with all applicable laws.</div>
+    </div>
+  </footer>
+
+  <div class="disclaimer">This agency provides digital marketing services only. We do not facilitate, arrange, or promote illegal activity. All services comply with applicable local laws.</div>
+
+</body>
+</html>
